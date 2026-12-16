@@ -26,7 +26,7 @@ The path editor in the Properties panel shows the path with its points and their
 
 - **Drag** a point or a handle to move it
 - **Double-click** a segment to add a point there
-- **Delete** removes the selected points
+- **Delete** removes the selected points. Select a whole shape and **Delete** removes it, holes and all; the path always keeps at least one shape
 - **Ctrl + scroll** (⌘ + scroll on Mac) zooms; **Ctrl + drag** (⌘ + drag) pans. **Reset Zoom** (the home button) fits the path again
 - Type an exact position, or a formula such as `=height`, in the **X** and **Y** boxes to place the selected point (see [Points That Follow a Formula](#points-that-follow-a-formula))
 - Click a curve handle and the **X** and **Y** boxes show where the handle itself is. A number typed there moves the handle just as dragging it would: under a **Matched** or **Aligned** point, the handle on the other side follows
@@ -41,6 +41,23 @@ The four point buttons set how the selected point's handles behave:
 **Mirror Left/Right** and **Mirror Top/Bottom** turn on symmetry, so you only draw part of a symmetric shape. With Mirror Left/Right on, edits are mirrored across the vertical line x = 0; with Mirror Top/Bottom on, across the horizontal line y = 0. Turn both on and you draw a quarter of the shape: every edit is copied to all four corners. Turning one on makes the path symmetric right away, keeping the half your selected points are on (or, with nothing selected, the half with more points); **Undo** puts it back. Drag a point onto the line and it joins its mirror image there; drag it off again and they split. With both on, a point where the two lines cross stays where it is.
 
 The pop-out button on the editor's toolbar moves the editor into its own window, for more room.
+
+### Selecting Points and Shapes
+
+- **Click a point** to select it
+- **Click a shape**, on its fill or its outline, to select all of it, along with any holes in it. Then drag it to move the whole shape
+- **Drag a box** around points to select them. Start on empty canvas, or on the fill of a shape that isn't selected: the shape stays put while you draw the box
+- **Drag an outline segment** of a shape that isn't selected to move just that segment
+- **Click empty canvas** to select nothing
+
+To change what is already selected:
+
+| Hold | Click | Drag |
+|---|---|---|
+| **Shift** | Adds a point or shape, or takes it out if it is already selected | Draws a box that adds the points inside it |
+| **Alt** (Option on Mac) | Nothing | Draws a box that takes the points inside it out |
+
+Press **Esc** before you let go of the mouse button to cancel a drag: a box leaves the selection as it was, and anything you were moving goes back.
 
 ## Points That Follow a Formula
 
