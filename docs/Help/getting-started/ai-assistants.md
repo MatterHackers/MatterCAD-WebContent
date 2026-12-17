@@ -109,6 +109,8 @@ When you update MatterCAD, start a new chat session, or reconnect the tool (in C
 
 ## What the AI Can Do
 
+The assistant can create and edit nested node graphs. See [Authoring Node Graphs through MCP](../workspace/mcp-node-graphs.md) for a working example.
+
 Once connected, the AI can:
 
 - **See your open designs** - list every open design tab by name, with where it is kept (its file, or your cloud library), whether it has unsaved changes, and which one is in front.
