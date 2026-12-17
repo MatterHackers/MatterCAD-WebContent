@@ -81,17 +81,23 @@ block's Width. Both levels remain editable in the Node Designer.
 - Declare an input with a value of type `number`, `int`, `boolean`, `string` or
   `choice`. A choice needs an `options` array containing its value. Numeric
   parameters snap to any supplied limits and step. Use `description` for a
-  tooltip and `showWhen` for conditional rows. Object slots take `geometry`,
-  `paths` or `copies` and omit the value.
+  tooltip and `showWhen` for conditional rows. Use `displayName` for the
+  title the row shows and `section` to put it under a heading; rows that
+  name the same section are grouped. Object slots take `geometry`, `paths`
+  or `copies`, omit the value and take no `displayName` or `section`.
 - A successful batch is one undo step. A refused step rolls the batch back.
   Check the reply for build failures and verify dimensions after each change.
 
-## Lengths and choice tabs
+## Lengths and choice rows
 
 Use `"units":"length"` on a number to accept millimeters or an inch suffix.
 For example, passing `"6in"` to a length input sets it to 152.4 mm.
-On a choice, use `"showAs":"tabs"` for a row of buttons or
-`"showAs":"dropdown"` for a menu. A choice can control other rows.
+On a choice, `"showAs":"buttons"` gives a row with the choice's name and a
+button for each option, and its description shows when you rest on the row.
+This is what a choice of three options or fewer gets when you leave `showAs`
+out; a longer one gets a menu. `"showAs":"tabs"` gives a row of tabs with no
+name, so use it only where the options explain themselves, and
+`"showAs":"dropdown"` gives a menu. A choice can control other rows.
 For example, set `"showWhen":"Sizing = \"Width\""` on a length input to
 show it only when the user picks Width.
 
