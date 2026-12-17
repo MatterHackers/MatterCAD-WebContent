@@ -117,3 +117,13 @@ Center puts 13.2 mm on each side and Right puts it all on the right.
 Choose Cells to drive the plate by Across again. Bins and blanks always
 use cell counts. Inspect `"nodePath":["Plate","Grid"]` with `get_object`
 to see how two sets of Line Copies and Place on Copies make the array.
+
+For bins, **Wall** controls the outside wall, **Divider** the partitions and
+**Floor** the material above the feet. **Rows** and **Columns** divide the
+inside evenly. The Compartments graph intersects the cutters with the inner
+perimeter to preserve the corners. **Stackable** adds the stacking lip.
+
+For bins and blanks, **Magnets** and **Screws** each offer **None**,
+**Corner** (four outer positions) and **Full** (four per cell). The graph
+uses 6.5 × 2.4 mm magnet pockets and 3.2 mm screw holes through the feet.
+Check a single cell with your hardware before printing a set.
