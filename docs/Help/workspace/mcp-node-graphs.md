@@ -11,7 +11,32 @@ External clients and the embedded assistant share the same tools. Call
 `list_catalog` with `{"section":"nodes"}` for node identifiers from the current
 Add Node menu. Use the full category and title when two entries share a name.
 The catalog includes shape and operation factories and a blank `Graph`.
-Loading saved tools or built-in examples as cards is outside this catalog.
+**My Tools** and **Examples** supply reusable graph cards. Use the full
+catalog ID, such as `Examples/Hold Z to 0`, with `add_node` to insert an
+independent editable copy.
+
+## Search the Library
+
+Call `list_catalog` with `{"query":"cube"}` to search **Included**, including
+**Design Apps** when available, plus the node menu and scene operations.
+The search matches all words in any order. The `included` list gives up to
+60 library paths. Check `total` and narrow the query if needed. Check
+`errors` for incomplete searches. A library path helps you find the item in
+the Library. Use IDs from `nodes` with `add_node`, `creatables` with
+`create`, and `operations` with `operate`. The search does not walk private
+folders. Saved tools on the toolbar or Favorites appear in **My Tools**.
+
+## Share a graph
+
+Right-click the graph and choose **Save as Tool**. The resulting MCX holds
+the nested graphs. Share that one file to keep the construction together.
+Drag a saved tool from the Library into another graph to reuse it as a card.
+Edits affect that instance only. To distribute a revision, share the updated
+file and replace older instances where you want the changes.
+
+Editors of the public [Design Apps](../library/design-apps.md) collection
+can put a finished design in that folder for everyone to use. Check the
+design on the test service before saving it in the production collection.
 
 ## Make a reusable shape
 
