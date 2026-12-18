@@ -74,6 +74,10 @@ block's Width. Both levels remain editable in the Node Designer.
   replaces its previous connection. A multiple input accepts another wire.
   Use the socket ID when names collide. Use `disconnect` with the same pairs
   to remove a wire or `delete_node` with the node name to remove a card.
+- `add_onscreen_handle` with the graph's `id` and an Input parameter's `name`
+  adds the handle the Input card's **Add On-Screen Handle** adds: an Arrow
+  Handle for a number, a Chip Handle for a choice, yes/no or whole number,
+  wired between the parameter and the settings it fed.
 - To expose an existing setting, connect from `["Input",""]` to the setting.
   To expose another result, connect its socket to `["Output",""]`. Read the
   graph again to see the generated names. For a formula like `=Input.Span/2`,

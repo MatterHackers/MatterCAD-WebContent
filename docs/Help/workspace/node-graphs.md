@@ -233,6 +233,8 @@ For example, wire a Cube into Place on Copies' **Geometry** and a Line Copies in
 
 A **Handles** node gives your graph a handle in the 3D view, so you can change a value by dragging instead of typing. Add an **Arrow Handle** from **Add Node > Handles** and wire a parameter from the **Input** node into its **Value**, then wire its **Result** on to the settings that parameter fed: the value passes through unchanged. Set **Position** to where the arrow starts, **Direction** to which way it points, and **Scale** to how many millimeters it moves for each 1 the value grows.
 
+The quickest way to add one is from the **Input** card: right-click a parameter's name and choose **Add On-Screen Handle**. A number gets an Arrow Handle and a choice, a yes/no or a whole number gets a Chip Handle, placed beside the Input card and already wired between the parameter and every setting it fed, so the handle shows in the 3D view at once. It is one undo step. A parameter that already has a handle shows the item greyed.
+
 A **Dial Handle** turns an angle, such as a Rotate's angle or a Circle Copies' sweep: its sphere sits **Radius** away from **Center**, turned **Value** degrees around **Axis** from **Start Direction** (counter-clockwise looking down the axis). Drag the sphere around the circle; the angle keeps counting past a full turn instead of jumping back to 0, and an arc shows how far it has turned.
 
 A **Radius Handle** sets a distance from a point, such as a Circle Copies' radius or half a cylinder's diameter: its sphere sits **Value** away from **Center** toward **Direction**, on a circle facing **Normal**. Drag the sphere toward or away from the center, and the circle grows or shrinks with it.
